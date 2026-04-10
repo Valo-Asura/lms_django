@@ -1,3 +1,7 @@
+# LMS Django
+
+This repository has been upgraded to use the 'main' branch as the default branch. Stale 'dev' branches have been merged and removed.
+
 # [Library Management System](https://lmsapp.pythonanywhere.com) [ LMS ]
 ###### This LMS is developed by using Django framework.
 
